@@ -19,6 +19,8 @@
 3. cd your project-folder
 4. `git init`
 5. `git checkout -b main`
+> If your git version is 2.28 or upper, you can type:
+`git init -b main`
 6. `git remote add origin https://github.com/user_name/project_name.git`
 7. `git add .`
 8. `git commit -m "commit info"`
