@@ -9,6 +9,7 @@
     [Upload of project from scratch require `git pull origin master . `  ] - ???
 
 5) `git pull origin master`
+    [If you get error `fatal: refusing to merge unrelated histories` you should type `git pull origin master --allow-unrelated-histories`]
 
 6) `git push origin master `
 
